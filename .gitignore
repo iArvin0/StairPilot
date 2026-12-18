@@ -1,0 +1,14 @@
+.venv/
+venv/
+lib/
+__pycache__/
+*.py[cod]
+*.log
+*.zip
+*.tmp
+*.jpg
+*.png
+.env*
+.vscode/
+.idea/
+Thumbs.db
